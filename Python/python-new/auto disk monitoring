@@ -1,0 +1,126 @@
+import shutil
+
+disk = shutil.disk_usage("/")
+
+total_disk = disk.total / (1024 ** 3)
+used_disk = disk.used / (1024 ** 3)
+free_disk = disk.free / (1024 ** 3)
+
+used_percentage = (used_disk / total_disk) * 100
+free_percentage = (free_disk / total_disk) * 100
+
+print("Total Disk:", round(total_disk, 2), "GB")
+print("Used Disk:", round(used_disk, 2), "GB")
+print("Free Disk:", round(free_disk, 2), "GB")
+
+print("Used Percentage:", round(used_percentage, 2), "%")
+print("Free Percentage:", round(free_percentage, 2), "%")
+
+.....................................................................................................
+
+  CODE EXPLANATION
+
+Line 1: Import Module
+
+import shutil
+
+Imports the shutil module to access disk information.
+
+Line 2: Collect Disk Information
+
+disk = shutil.disk_usage("/")
+
+Automatically collects disk information from the root filesystem /.
+
+It returns three values:
+
+* disk.total = Total disk bytes.
+* disk.used = Used disk bytes.
+* disk.free = Available disk bytes.
+
+Line 3: Convert Bytes into GB
+
+total_disk = disk.total / (1024 ** 3)
+
+Linux disk information is returned in bytes.
+
+1 GB = 1024 × 1024 × 1024 bytes.
+
+Therefore, we divide by 1024 ** 3 to convert bytes into GB.
+
+The same calculation is performed for used and free disk space.
+
+Line 4: Calculate Disk Percentage
+
+used_percentage = (used_disk / total_disk) * 100
+
+Formula:
+
+Used Disk Percentage = (Used Disk / Total Disk) × 100
+
+free_percentage = (free_disk / total_disk) * 100
+
+Formula:
+
+Free Disk Percentage = (Free Disk / Total Disk) × 100
+
+Line 5: Display Results
+
+print()
+
+Displays the disk information on the terminal.
+
+round(total_disk, 2)
+
+Rounds the result to two decimal places.
+
+Example: 10.56789 becomes 10.57.
+
+6. EXPECTED OUTPUT
+Total Disk: 20.0 GB
+Used Disk: 8.5 GB
+Free Disk: 11.5 GB
+Used Percentage: 42.5 %
+Free Percentage: 57.5 %
+
+.....................................................................................................
+
+  WHAT IS THIS PROGRAM?
+
+This Python program automatically checks the actual disk space of a Linux server.
+
+Instead of manually entering disk values, Python collects information directly from the operating system.
+
+It displays:
+
+* Total Disk Space
+* Used Disk Space
+* Free Disk Space
+* Used Disk Percentage
+* Free Disk Percentage
+
+.....................................................................................................
+ DevOps, server monitoring is important.
+
+We use disk monitoring to:
+
+* Check server storage.
+* Identify low disk space.
+* Prevent server storage from becoming full.
+* Monitor AWS EC2 and Linux servers.
+* Generate automated disk usage reports.
+
+.......................................................................................................
+
+Module: shutil
+
+shutil is a built-in Python module used for high-level file operations.
+
+Function:
+
+shutil.disk_usage("/")
+
+It collects disk information from the specified filesystem.
+
+......................................................................................................
+
