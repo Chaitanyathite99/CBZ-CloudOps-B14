@@ -1,0 +1,36 @@
+#import module subprocess
+import subprocess
+
+#take input from user
+username = input("Enter your new username: ")
+
+#run module subprocess
+subprocess.run(["useradd", "-m", username], check=True)
+
+#print the result
+print("Your linux user is created successfully..............")
+
+.....................................................................................................
+step = save file
+run .py file = python3 (file_name).py
+
+.....................................................................................................
+give input to the file automation...
+Ex. enter your new username: devops
+
+result print automatically..........................................................................
+
+add permission to your new user..
+usermod -aG sudo devops (give him sudo permission..)
+
+#switch user
+su devops
+..................................................................................................
+
+use always sudo in front of the command
+Ex. sudo touch demo.txt
+
+sudo ls
+
+created file shows
+
