@@ -1,0 +1,38 @@
+game = ["demo1", "demo2", 1, 2, 3, 3] === [] inside the box all values as list.
+
+if we want to add some values then we use == append.
+game = ["demo1", "demo2", 1, 2, 3, 3]
+game.append("demo3")
+print(game)
+
+output will come and your "demo3" element added on last part.
+
+................................................................................
+
+if you want to remove an element from your list then use remove.
+game = ["demo1", "demo2", 1, 2, 3, 3]
+game.remove("demo3")
+print(game)
+
+output will come and your "demo3" element has been remove from your list []
+
+.................................................................................
+
+if you want to insert an element in your list then use insert.
+
+game = ["demo1", "demo2", 1, 2, 3, 3]
+game.insert(0,"demo3")  ====== 0 is a number where to add your element and demo3 is your string element.
+print(game)
+
+...............................................................................
+ if you want to sort your list then use sort == (only for numbers)
+
+game = [1, 2, 3, 3, 3, 4, 5, 4, 5]
+game.sort() === if condition is ture
+
+game.sort(reverse=True) === when you want to reverse your condition
+print(game)
+/.................................................................................................
+
+
+
