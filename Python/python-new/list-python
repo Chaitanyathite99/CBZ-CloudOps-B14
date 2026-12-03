@@ -1,3 +1,9 @@
+data structure....................................(list, tuple, dictionary, set).
+
+............................................................................................................
+                      list
+............................................................................................................
+
 game = ["demo1", "demo2", 1, 2, 3, 3] === [] inside the box all values as list.
 
 if we want to add some values then we use == append.
@@ -34,5 +40,125 @@ game.sort(reverse=True) === when you want to reverse your condition
 print(game)
 /.................................................................................................
 
+tuple
+................................................................................................................
+its shows in round (), its immutable. we can add but not edit
+
+colour = ("white", "black", "yellow")
+print(colour)
+
+we print our variable..
+
+now we want to add in this varibale 
+then we can add one more variable and adding into perivous variable
+
+colour = ("white", "black", "yellow")
+print(colour)
+
+more_colour = ("red", "green")
+all_colour = colour + more_colour
+# all_colour is the another one variable to our old varibale 
+
+print(colour)
+
+it canprint both variable toghter....
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+colour = ("white", "black", "yellow")
+print(colour)
+print(len(colour))  >>>>>>>>>>> it used to count as elemnt as a number.
+....................................................................................................................
+                      dictonary
+.................................................................................................................
+
+dictionary is the bunch of key pair values as like name : demo.
+and its look in {...}, 
+
+colour = {
+"name": "demo",
+"age": "100000",
+"city": "pune"
+}
+
+print(colour)
+
+then we can get our output.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+if we want to add another key pair values inside the dictionary then we used .add fuction
+
+
+colour = {
+"name": "demo",
+"age": "100000",
+"city": "pune"
+}
+
+print(colour)
+
+#adding new element.............
+colour["gmail"] = "demo123@gmail.com"
+print(colour)
+
+then you can get your output.
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+if you want to remove element from dictionary then you use .pop
+
+colour = {
+"name": "demo",
+"age": "100000",
+"city": "pune"
+}
+
+print(colour)
+
+#remove an element...........
+
+colour.pop("age")
+print(colour)
+
+now you can get your output with remove value
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+      set
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+set is unordered (always print new style or element)
+set includes number (integer) and name (string)
+set automatically remove duplicate values
+set used {....}
+
+
+colour = {"white", "black", 1, 1, 1, 1, 2, "balck", "green"}
+print(colour)
+
+then it can show you your output.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+if we want to add an element in this varibale 
+then we use
+
+colour.add("red")
+print(colour)
+
+then the fuction can work and give your output.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ if we want to remvoe
+then we use
+
+colour.remove("pink")
+print(colour)
+
+if you dont have the element (pink) then you get error.
+then we use .discard (this is the advance version of set .remove if element available then they remove if not available then its not showing error)
+
+colour.discard("pink")
+print(colour)
+
+it work without error.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 
