@@ -83,6 +83,32 @@ colour = {
 print(colour)
 
 then we can get our output.
+
+>>>>>>>>>>>>>. devops task >>>>>>>>>>>>>>>>>>>>>>>
+Q - print ip,tier,key,sgroup, but in key pair value.
+
+answer - 
+
+server = {
+"name": "demo",
+"ip": "10.0.0.1",
+"key": "cloud",
+"server-type": "t3.micro",
+"sg": "default",
+"GB": "20GB"
+}
+
+print("INstance-Name: ", server["name"])
+print("ip-address: ", server["ip"])
+print("AWS-key: ", server["key"])
+print("instance-type: ", server["server-type"])
+print("Security-group: ", server["sg"])
+print("storage: ", server["GB"])
+
+print("this is your instance configration.........................")
+
+then you ccan get key pair value format.
+ex.
 >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 if we want to add another key pair values inside the dictionary then we used .add fuction
